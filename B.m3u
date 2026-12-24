@@ -3,8 +3,6 @@
 -------------------------
 Kurdsih News
 --------------------------
-#EXTINF:-1 tvg-name="Nûçe TV" group-title="Kurdish News",Nûçe TV.
-https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
 #EXTINF:-1  tvg-name="AVA TV"  group-title="Kurdish News",AVA News.
 https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-name="Kurdsat News" group-title="Kurdish News",Kurdsat News.
@@ -17,35 +15,27 @@ https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 https://live.host247.net/gk/gksat/chunklist_w950982176.m3u8
 #EXTINF:-1 tvg-name="K24" group-title="Kurdish News",K24.
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-name="Nûçe TV" group-title="Kurdish News",Nûçe TV.
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
 
 --------------------------
 --------------------------
 Kurdish Sattelite
 --------------------------
+#EXTINF:-1 tvg-name="KURDSAT" group-title="Kurdish Sat",KURDSAT
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-name="kurdmax sorani" group-title="Kurdish Sat",KURDMAX TV SORANI
+https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8
 #EXTINF:-1 tvg-name="Kurd Channel TV" group-title="Kurdish Sat",Kurd Channel TV
 https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Nûçe TV" group-title="Kurdish Sat",Nûçe TV
-https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
 #EXTINF:-1 tvg-name="AMOZHGARY TV" group-title="Kurdish Sat", AMOZHGARY TV
 https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-name="AVA TV" group-title="Kurdish Sat",AVA News
-https://ava2.store/upload/ava.m3u8
-#EXTINF:-1 tvg-name="K24" group-title="Kurdish News",K24
-https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-name="Kurdsat News" group-title="Kurdish Sat",Kurdsat News
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-name="Channel 8" group-title="Kurdish Sat", Channel 8 News
-https://live.channel8.com/Channel8-Kurdish/index.m3u8
-#EXTINF:-1 tvg-name="Rudaw" group-title="Kurdish Sat", Rudaw
-https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 #EXTINF:-1 tvg-name="Iraqia Kurdish" group-title="Kurdish Sat", Iraqia Kurdish
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 #EXTINF:-1 tvg-name="Kurdistan TV" group-title="Kurdish Sat", Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist_w1867501589_b1700000_sleng_t64MTA4MHA=.m3u8
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/chunklist_w1714296987.m3u8
 #EXTINF:-1 tvg-name="AMOZHGARY Academy TV" group-title="Kurdish Sat",AMOZHGARY Academy TV
 https://app-live.org/live/a267c1b3/index.m3u8
-#EXTINF:-1 tvg-name="Gali Kurdistan" group-title="Kurdish Sat",Gali Kurdistan
-https://live.host247.net/gk/gksat/chunklist_w950982176.m3u8
 #EXTINF:-1 tvg-name="BANGAWAZ TV" group-title="Kurdish Sat",BANGAWAZ TV
 http://bangawaztv.ddns.net:40/live/bangawaztv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cira TV" group-title="Kurdish Sat",Cira TV
@@ -57,25 +47,15 @@ https://dengetv.ozelip.com:3143/live/dengelive.m3u8
 #EXTINF:-1 tvg-name="EUROKURD" group-title="Kurdish Sat",EUROKURD
 http://baskhd.ddns.net:40/live/Eurokurd/index.m3u8
 #EXTINF:-1 tvg-name="Spedatv" group-title="Kurdish Sat", Speda TV
-https://speda1.site/upload/images/spedahd.m3u8
+https://www.speda4.site/upload/images/spedahd.m3u8
 #EXTINF:-1 tvg-name="JIN TV" group-title="Kurdish Sat",JIN TV
 https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-name="Kurdistan TV" group-title="Kurdish Sat",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist_w1791118443_b1700000_sleng_t64MTA4MHA=.m3u8
-#EXTINF:-1 tvg-name="K24 FHD" group-title="Kurdish Sat",K24 FHD
-https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-name="KURDSAT" group-title="Kurdish Sat",KURDSAT
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-name="Komala" group-title="Kurdish Sat",Komala
 https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Kurd Channel" group-title="Kurdish Sat",Kurd Channel
-https://kurdchhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Med Muzik TV" group-title="Kurdish Sat",Med Muzik TV
 https://hlspackager.akamaized.net/live/DB/MED_MUSIC/HLS/MED_MUSIC.m3u8
 #EXTINF:-1 tvg-name="Nûçe TV" group-title="Kurdish Sat",Nûçe TV m
 https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
-#EXTINF:-1 tvg-name="Rehber TV" group-title="Kurdish Sat",Rehber TV
-https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Ronahi TV" group-title="Kurdish Sat",Ronahi TV
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
 #EXTINF:-1 tvg-name="Rojava TV" group-title="Kurdish Sat",Rojava TV
@@ -110,22 +90,14 @@ Kurdish Local
 http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 #EXTINF:-1 tvg-name="KHAK TV" group-title="Kurdish Local",KHAK TV
 http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
-#EXTINF:-1 tvg-name="Biner TV" group-title="Kurdish Local",Biner tv
-https://cdn.karwan.tv/biner-zaxo/index.m3u8
 #EXTINF:-1 tvg-name="Halabja TV" group-title="Kurdish Local",Halabja tv
 http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Shna TV" group-title="Kurdish Local",Shna TV
 http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
-#EXTINF:-1 tvg-name="Znar Kids" group-title="Kurdish Local",Znar Kids.
-https://183.bozztv.com/giatv/giatv-znarkids/znarkids/playlist.m3u8
 #EXTINF:-1 tvg-name="Hormzyar" group-title="Kurdish Local",Hormzyar
 http://avrstream.com:1935/live/HormzyarHD/playlist.m3u8
-#EXTINF:-1 tvg-name="Dekan Quran Alkareem" group-title="Kurdish Local",Dekan Quran Alkareem
-https://live20.bozztv.com/giatv/giatv-dekanquran/dekanquran/chunks.m3u8
 #EXTINF:-1 tvg-name="RED TV" group-title="Kurdish Local",RED TV
 http://avrstream.com:1935/live/REDTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Komal TV Hawler" group-title="Kurdish Local",Komal TV Hawler
-https://lbgo.bozztv.com/ssh101/ssh101/onetvkomall/chunks.m3u8
 #EXTINF:-1 tvg-name="Barin Quran" group-title="Kurdish Local",Barin Quran
 http://baskhd.ddns.net:40/live/QURANHDTV/mono.m3u8
 #EXTINF:-1 tvg-name="Barin Family" group-title="Kurdish Local",Barin Family
@@ -138,14 +110,8 @@ https://cdn.karwan.tv/bnar-movies/index.m3u8
 https://cdn.karwan.tv/bnar-family/index.m3u8
 #EXTINF:-1 tvg-name="Barin Movies" group-title="Kurdish Local",Barin Movies
 https://cdn.karwan.tv/barin-movies/index.m3u8
-#EXTINF:-1 tvg-name="Speda Drama" group-title="Kurdish Local",Speda Drama
-https://speda2.site/upload/images/spedadrama.m3u8
 #EXTINF:-1 tvg-name="Infinity TV" group-title="Kurdish Local",Infinity TV
 https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Animal Box" group-title="Kurdish Local",Animal Box
-https://live20.bozztv.com/giatv/giatv-animalbox/animalbox/chunks.m3u8
-#EXTINF:-1 tvg-name="Walla" group-title="Kurdish Local",Walla
-https://live20.bozztv.com/giatv/giatv-wallatv88/wallatv88/chunks.m3u8
 #EXTINF:-1 tvg-name="AVAR TV" group-title="Kurdish Local",AVAR TV
 https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-name="ALA TV" group-title="Kurdish Local",ALA TV
@@ -158,54 +124,16 @@ http://baskhd2.ddns.net:1935/live/basktv/playlist.m3u8
 http://avrstream.com:1935/live/Kurd7HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Derin tv" group-title="Kurdish Local", Derin tv
 http://baskhd.ddns.net:40/live/Derin/index.m3u8?checkedby:kurdtv1
-#EXTINF:-1 tvg-name="One Kids" group-title="Kurdish Local",One Kids
-http://217.76.62.187/hls/kids.m3u8
-#EXTINF:-1 tvg-name="Eman TV" group-title="Kurdish Local",Eman TV
-https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-name="ESRA TV 1" group-title="Kurdish Local",ESRA TV 1
-https://live20.bozztv.com/giatv/giatv-ESRAHD/ESRAHD/chunks.m3u8
-#EXTINF:-1 tvg-name="ESRA TV 2" group-title="Kurdish Local",ESRA TV 2
-https://live20.bozztv.com/giatv/giatv-esra2hd_kamalblbas/esra2hd_kamalblbas/chunks.m3u8
 #EXTINF:-1 tvg-name="Farmoda TV" group-title="Kurdish Local",Farmoda TV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Graryan TV" group-title="Kurdish Local",Graryan TV
-https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u8
 #EXTINF:-1 tvg-name="KIDCO" group-title="Kurdish Local",KIDCO
 http://avrstream.com:1935/live/kidcohd/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN SHOW" group-title="Kurdish Local",MMN SHOW
-http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN NEWS" group-title="Kurdish Local",MMN NEWS.
-http://mmn.mypsx.net:1935/live/mmnhdnews/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN MOVIES" group-title="Kurdish Local",MMN MOVIES
-http://mmn.mypsx.net:1935/live/mmnhdmovies/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN CLIP" group-title="Kurdish Local",MMN CLIP
-http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN ACTION" group-title="Kurdish Local",MMN ACTION
-http://mmn.mypsx.net:1935/live/mmnhdaction/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN KIDS" group-title="Kurdish Local",MMN KIDS
-http://mmn.mypsx.net:1935/live/mmnhdkids/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN QURAN" group-title="Kurdish Local",MMN QURAN
-http://mmn.mypsx.net:1935/live/mmnhdquran/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN SPORT" group-title="Kurdish Local",MMN SPORT
-http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
 #EXTINF:-1 tvg-name="Mihrab TV" group-title="Kurdish Local",Mihrab TV
 http://bblserver.ddns.net:1935/live/mihrabfm/playlist.m3u8
 #EXTINF:-1 tvg-name="Mix TV" group-title="Kurdish Local",Mix TV
 http://avrstream.com:1935/live/Mix-kurdy/playlist.m3u8?fbclid=IwY2xjawJqPHxleHRuA2FlbQIxMQABHnMOKA67ZkZIJS5ctKSN2-BD8wmcqKIGtVwZIOMvIVLCflJYceBiqt8_myYt_aem_RSxVnDSyf3hVI9TpHIqH9Q
-#EXTINF:-1 tvg-name="Qalam" group-title="Kurdish Local",Qalam
-http://109.71.252.138/Qalamtv/video.m3u8?token=yusfstaore@asdasdfadaaafffs
-#EXTINF:-1 tvg-name="Parwarday Slemany" group-title="Kurdish Local",Parwarday Slemany
-https://183.bozztv.com/giatv/giatv-parwardasuli/parwardasuli/playlist.m3u8
 #EXTINF:-1 tvg-name="Shna quran HD" group-title="Kurdish Local",Shna quran HD
 http://rawshan.ddns.net:1935/live/rawshantv/playlist.m3u8
-#EXTINF:-1 tvg-name="SPI QURAN HD" group-title="Kurdish Local",SPI QURAN HD
-https://live20.bozztv.com/giatv/giatv-spi_quran_hd/spi_quran_hd/chunks.m3u8
-#EXTINF:-1 tvg-name="SPI Kids 4K" group-title="Kurdish Local",SPI Kids 4K
-https://live20.bozztv.com/giatv/giatv-spikids4k2025/spikids4k2025/chunks.m3u8
-#EXTINF:-1 tvg-name="SOZ QURAN" group-title="Kurdish Local",SOZ QURAN
-http://live20.bozztv.com/giatv/giatv-sozquran/sozquran/chunks.m3u8
-#EXTINF:-1 tvg-name="SOZ TV" group-title="Kurdish Local",SOZ TV
-https://live20.bozztv.com/giatv/giatv-sozetv/sozetv/chunks.m3u8
 #EXTINF:-1 tvg-name="Zaytoun TV" group-title="Kurdish Local",Zaytoun TV
 https://barham.short.gy/VPTcoB.m3u8
 #EXTINF:-1 tvg-name="Zaytoun Sport TV" group-title="Kurdish Local",Zaytoun Sport TV
@@ -214,14 +142,6 @@ https://barham.short.gy/zvgsport.m3u8
 http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Afarin Baxcha TV" group-title="Kurdish Local",Afarin Baxcha TV
 http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin Radio" group-title="Kurdish Local",Afarin Radio
-http://afarintv2.flashmediacast.com:1935/afarinTV/d1/livestream/HawezHD.m3u8
-#EXTINF:-1 tvg-name="J media" group-title="Kurdish Local",J media
-http://jegrmediahussen.com:8088/JMedia/index.m3u8
-#EXTINF:-1 tvg-name="Garyan media" group-title="Kurdish Local",Garyan media
-https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u8
-#EXTINF:-1 tvg-name="Peshang" group-title="Kurdish Local",Peshang
-https://stream.forcaroo.com/stream/hls/desktop.m3u8
 #EXTINF:-1 tvg-name="Ashti quarn" group-title="Kurdish Local", Ashti quarn
 http://avrstream.com:1935/live/AshtiTV/playlist.m3u8
 #EXTINF:-1 tvg-name="IMK quarn" group-title="Kurdish Local", IMK quarn
@@ -230,93 +150,8 @@ http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Shar tv" group-title="Kurdish Local",Shar tv
 http://avrstream.com:1935/live/SHARTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Sunnat tv" group-title="Kurdish Local",Radio Sunnat
-https://183.bozztv.com/giatv/giatv-rsunnat/rsunnat/playlist.m3u8
-#EXTINF:-1 tvg-name="Znar Kids" group-title="Kurdish Local",Znar Kids
-https://183.bozztv.com/giatv/giatv-znarkids/znarkids/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Kurdi" group-title="Kurdish Local",Radio Kurdi
-https://183.bozztv.com/giatv/giatv-radiokurdi/radiokurdi/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Walla FM" tvg-logo="" group-title="Kurdish Local",Walla Fm
-https://cdn.karwan.tv/WALAFM/index.m3u815:02
 #EXTINF:-1 tvg-id="" tvg-name="Shar TV NEW" tvg-logo="" group-title="Kurdish Local",Shar TV New
 http://avrstream.com:1935/live/SHARTV/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Shar Quran TV " tvg-logo="" group-title="Kurdish Local",Shar Quran TV New
-https://live20.bozztv.com/giatv/giatv-sharqurantv/sharqurantv/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Duhok Movies TV" tvg-logo="" group-title="Kurdish Local",Duhok Movies TV
-https://lbgo.bozztv.com/ssh101/live/Duhok_Moves/chunks.m3u8?lb_backend_hint=6
-#EXTINF:-1 tvg-id="" tvg-name="Remar TV" tvg-logo="" group-title="Kurdish Local",Ramer TV
-https://lbgo.bozztv.com/ssh101/live/stv-oremar/playlist.m3u8
---------------------------
---------------------------
-Kurdish Kids
--------------------------
-#EXTINF:-1 tvg-name="Afarin TV." group-title="Kurdish Kids",Afarin TV.
-http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin Baxcha TV." group-title="Kurdish Kids",Afarin Baxcha TV.
-http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin Radio." group-title="Kurdish Kids",Afarin Radio.
-http://afarintv2.flashmediacast.com:1935/afarinTV/d1/livestream/HawezHD.m3u8
-
-#EXTINF:-1 tvg-name="KIDCO." group-title="Kurdish Kids",KIDCO.
-http://avrstream.com:1935/live/kidcohd/playlist.m3u8
-#EXTINF:-1 tvg-name="MMN KIDS." group-title="Kurdish Kids",MMN KIDS.
-http://mmn.mypsx.net:1935/live/mmnhdkids/playlist.m3u8
-#EXTINF:-1 tvg-name="Znar Kids" group-title="Kurdish Kids",Znar Kids.
-https://183.bozztv.com/giatv/giatv-znarkids/znarkids/playlist.m3u8
-#EXTINF:-1 tvg-name="SPI Kids 4K." group-title="Kurdish Kids",SPI Kids 4K.
-https://live20.bozztv.com/giatv/giatv-spikids4k2025/spikids4k2025/chunks.m3u8
-#EXTINF:-1 tvg-name="Zarok TV Sorani." group-title="Kurdish Kids",Zarok TV Sorani.
-https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
---------------------------
---------------------------
-Kurdish Sport
---------------------------
-#EXTINF:-1 tvg-name="Zaytoun Sport TV." group-title="Kurdish Sport",Zaytoun Sport TV.
-https://barham.short.gy/zvgsport.m3u8
-#EXTINF:-1 tvg-name="Zaytoun Sport V1 TV." group-title="Kurdish Sport",Zaytoun Sport V1 TV.
-https://kardovip.short.gy/Zaytounsport1.m3u8
-#EXTINF:-1 tvg-name="Zaytoun Sport V2 TV." group-title="Kurdish Sport",Zaytoun Sport V2 TV.
-https://kardovip.short.gy/Zaytounsport2.m3u8
---------------------------
---------------------------
-Kurdish Radio
---------------------------
-#EXTINF:-1 tvg-name="Radyo YEK" group-title="Kurdish Radio",Radyo YEK
-https://listen.radioking.com/radio/119251/stream/158701
-#EXTINF:-1 tvg-name="ARTA Radio" group-title="Kurdish Radio",ARTA Radio
-https://hlspackager.akamaized.net/live/DB/ARTA_RADIO/HLS/ARTA_RADIO.m3u8
-#EXTINF:-1 tvg-name="Radyo Veng" group-title="Kurdish Radio",Radyo Veng
-https://live.radyo.in/8012/stream
-#EXTINF:-1 tvg-name="Radyo Govend" group-title="Kurdish Radio",Radyo Govend
-https://stream-161.zeno.fm/xzzu8kynq2zuv?zs=w04YDGOKToyGJYh-k6AlCw
-#EXTINF:-1 tvg-name="Radyo Rojava" group-title="Kurdish Radio",Radyo Rojava
-https://stream-151.zeno.fm/h6mn2c8ha8zuv?zs=ypMmYTDWSUCBQY2UZkzE2A
-#EXTINF:-1 tvg-name="Radyo Dirbêsî" group-title="Kurdish Radio",Radyo Dirbêsî
-http://5.9.71.122:8267/stream
-#EXTINF:-1 tvg-name="Radyo Azadî" group-title="Kurdish Radio",Radyo Azadî
-https://amed.ozelip.com/8040/stream
-#EXTINF:-1 tvg-name="Radyo Arîn" group-title="Kurdish Radio",Radyo Arîn
-https://ilahi.ozelip.com/8042/stream
-#EXTINF:-1 tvg-name="Radyo Morî" group-title="Kurdish Radio",Radyo Morî
-https://amed.ozelip.com/8040/stream
-#EXTINF:-1 tvg-name="Radyo Dawet" group-title="Kurdish Radio",Radyo Dawet
-https://stream-159.zeno.fm/yr5dpxrr7mzuv?zs=-4nOsiQnSsm3w-vxT_FKcw
-#EXTINF:-1 tvg-name="Radyo Kurdflîx" group-title="Kurdish Radio",Radyo Kurdflîx
-https://stream-158.zeno.fm/gmdsp1mgs7zuv?zs=qGQclys8TDKTwsiHAd9_Ug
-#EXTINF:-1 tvg-name="Radyo 7Fla" group-title="Kurdish Radio",Radyo 7Fla
-https://stream-161.zeno.fm/pnbrptybs2zuv?zs=VW8tyvHGRFS9f2Ff7eis6Q
-#EXTINF:-1 tvg-name="Radyo Waar" group-title="Kurdish Radio",Radyo Waar
-https://c2.radioboss.fm:18564/stream
-#EXTINF:-1 tvg-name="Radyo Dengê Zelal" group-title="Kurdish Radio",Radyo Dengê Zelal
-https://dengezelalradyo.ozelip.com:8546/stream
-#EXTINF:-1 tvg-name="Radyo Dengê Îlahî" group-title="Kurdish Radio",Radyo Dengê Îlahî
-https://ssl22.radyotelekom.com:8224/stream
-#EXTINF:-1 tvg-id="" tvg-name="Walla FM" tvg-logo="" group-title="Kurdish Radio",Walla Fm.
-https://cdn.karwan.tv/WALAFM/index.m3u815:02
---------------------------
-Kurdsih VIP
---------------------------
---------------------------
 -------------------------
 Kids World
 -------------------------
@@ -384,244 +219,4 @@ https://the-pet-collective-international-au.samsung.wurl.tv/3000.m3u8
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb543d18726c678c9ed43866cef042a5f94b1fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7356db80148b61299bce8c37683f03409a5e5afba358b38ab50a5ad969a5af1c56953145f59617cd811bea87d3588311d370f9099c93a68ace4287d0927ea855b5635f0d7a24ccd121c0fb74dcb4f2acdefa0b4a6f2f17828a81ff5f4ee92d217dcb8f003bf89d69aaa83688614ddb4af81dc658d81aca69c7812e408d9ba6222159c4a43b4707ea898199f2347c9f67fcaaeddc77463e977e656ac677d12e2739dfa88544c48b229fb8278aa37a5d16f4d114cbd3e2d8af878444ca719187ecce690b0e4214128a58959f6ff020c937fd9d446f0f1b04e5b17df0abf512706e468d851ef31618b2d4c2c3fc0629c56d1e15b9358d1555229c7a3c3cd62cff9b2e65c67359d27b6ead18108445b3e979a1e98bab5675e5acb2289558e6bb0edde111e93c6c2b659dc66c0e15022daaa10c641d70c057ebc0c5e7637b69c1feceeccf4037012d6d3c298fe5e230d6cef7201312ce443522133412850fc266cf0a2b527a297f702397c1e3fd084e7a5881c048f9bc859c6a1d9121/24/1280x720_3071200/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon (Germany)" group-title="Kids World",Nickelodeon (Germany)
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-
----------------------------------
----------------------------------
-Wordls Sport
---------------------------------
-
--------------------------------
--------------------------------
-Ramazan Shulur Quran
------------------------------
-#EXTM3U
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفاتحة
-https://server6.mp3quran.net/shakoor/001.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة البقرة
-https://server6.mp3quran.net/shakoor/002.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة آل عمران
-https://server6.mp3quran.net/shakoor/003.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النساء
-https://server6.mp3quran.net/shakoor/004.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المائدة
-https://server6.mp3quran.net/shakoor/005.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأنعام
-https://server6.mp3quran.net/shakoor/006.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأعراف
-https://server6.mp3quran.net/shakoor/007.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأنفال
-https://server6.mp3quran.net/shakoor/008.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التوبة
-https://server6.mp3quran.net/shakoor/009.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة يونس
-https://server6.mp3quran.net/shakoor/010.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة هود
-https://server6.mp3quran.net/shakoor/011.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة يوسف
-https://server6.mp3quran.net/shakoor/012.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الرعد
-https://server6.mp3quran.net/shakoor/013.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة إبراهيم
-https://server6.mp3quran.net/shakoor/014.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحجر
-https://server6.mp3quran.net/shakoor/015.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النحل
-https://server6.mp3quran.net/shakoor/016.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الإسراء
-https://server6.mp3quran.net/shakoor/017.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الكهف
-https://server6.mp3quran.net/shakoor/018.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة مريم
-https://server6.mp3quran.net/shakoor/019.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة طه
-https://server6.mp3quran.net/shakoor/020.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأنبياء
-https://server6.mp3quran.net/shakoor/021.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحج
-https://server6.mp3quran.net/shakoor/022.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المؤمنون
-https://server6.mp3quran.net/shakoor/023.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النور
-https://server6.mp3quran.net/shakoor/024.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفرقان
-https://server6.mp3quran.net/shakoor/025.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الشعراء
-https://server6.mp3quran.net/shakoor/026.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النمل
-https://server6.mp3quran.net/shakoor/027.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القصص
-https://server6.mp3quran.net/shakoor/028.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة العنكبوت
-https://server6.mp3quran.net/shakoor/029.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الروم
-https://server6.mp3quran.net/shakoor/030.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة لقمان
-https://server6.mp3quran.net/shakoor/031.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة السجدة
-https://server6.mp3quran.net/shakoor/032.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأحزاب
-https://server6.mp3quran.net/shakoor/033.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة سبأ
-https://server6.mp3quran.net/shakoor/034.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة فاطر
-https://server6.mp3quran.net/shakoor/035.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة يس
-https://server6.mp3quran.net/shakoor/036.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الصافات
-https://server6.mp3quran.net/shakoor/037.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة ص
-https://server6.mp3quran.net/shakoor/038.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الزمر
-https://server6.mp3quran.net/shakoor/039.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة غافر
-https://server6.mp3quran.net/shakoor/040.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة فصلت
-https://server6.mp3quran.net/shakoor/041.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الشورى
-https://server6.mp3quran.net/shakoor/042.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الزخرف
-https://server6.mp3quran.net/shakoor/043.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الدخان
-https://server6.mp3quran.net/shakoor/044.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الجاثية
-https://server6.mp3quran.net/shakoor/045.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأحقاف
-https://server6.mp3quran.net/shakoor/046.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة محمد
-https://server6.mp3quran.net/shakoor/047.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفتح
-https://server6.mp3quran.net/shakoor/048.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحجرات
-https://server6.mp3quran.net/shakoor/049.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة ق
-https://server6.mp3quran.net/shakoor/050.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الذاريات
-https://server6.mp3quran.net/shakoor/051.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الطور
-https://server6.mp3quran.net/shakoor/052.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النجم
-https://server6.mp3quran.net/shakoor/053.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القمر
-https://server6.mp3quran.net/shakoor/054.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الرحمن
-https://server6.mp3quran.net/shakoor/055.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الواقعة
-https://server6.mp3quran.net/shakoor/056.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحديد
-https://server6.mp3quran.net/shakoor/057.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المجادلة
-https://server6.mp3quran.net/shakoor/058.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحشر
-https://server6.mp3quran.net/shakoor/059.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الممتحنة
-https://server6.mp3quran.net/shakoor/060.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الصف
-https://server6.mp3quran.net/shakoor/061.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الجمعة
-https://server6.mp3quran.net/shakoor/062.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المنافقون
-https://server6.mp3quran.net/shakoor/063.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التغابن
-https://server6.mp3quran.net/shakoor/064.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الطلاق
-https://server6.mp3quran.net/shakoor/065.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التحريم
-https://server6.mp3quran.net/shakoor/066.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الملك
-https://server6.mp3quran.net/shakoor/067.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القلم
-https://server6.mp3quran.net/shakoor/068.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الحاقة
-https://server6.mp3quran.net/shakoor/069.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المعارج
-https://server6.mp3quran.net/shakoor/070.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة نوح
-https://server6.mp3quran.net/shakoor/071.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الجن
-https://server6.mp3quran.net/shakoor/072.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المزمل
-https://server6.mp3quran.net/shakoor/073.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المدثر
-https://server6.mp3quran.net/shakoor/074.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القيامة
-https://server6.mp3quran.net/shakoor/075.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الإنسان
-https://server6.mp3quran.net/shakoor/076.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المرسلات
-https://server6.mp3quran.net/shakoor/077.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النبأ
-https://server6.mp3quran.net/shakoor/078.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النازعات
-https://server6.mp3quran.net/shakoor/079.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة عبس
-https://server6.mp3quran.net/shakoor/080.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التكوير
-https://server6.mp3quran.net/shakoor/081.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الانفطار
-https://server6.mp3quran.net/shakoor/082.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المطففين
-https://server6.mp3quran.net/shakoor/083.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الانشقاق
-https://server6.mp3quran.net/shakoor/084.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة البروج
-https://server6.mp3quran.net/shakoor/085.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الطارق
-https://server6.mp3quran.net/shakoor/086.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الأعلى
-https://server6.mp3quran.net/shakoor/087.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الغاشية
-https://server6.mp3quran.net/shakoor/088.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفجر
-https://server6.mp3quran.net/shakoor/089.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة البلد
-https://server6.mp3quran.net/shakoor/090.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الشمس
-https://server6.mp3quran.net/shakoor/091.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الليل
-https://server6.mp3quran.net/shakoor/092.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الضحى
-https://server6.mp3quran.net/shakoor/093.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الشرح
-https://server6.mp3quran.net/shakoor/094.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التين
-https://server6.mp3quran.net/shakoor/095.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة العلق
-https://server6.mp3quran.net/shakoor/096.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القدر
-https://server6.mp3quran.net/shakoor/097.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة البينة
-https://server6.mp3quran.net/shakoor/098.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الزلزلة
-https://server6.mp3quran.net/shakoor/099.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة العاديات
-https://server6.mp3quran.net/shakoor/100.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة القارعة
-https://server6.mp3quran.net/shakoor/101.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة التكاثر
-https://server6.mp3quran.net/shakoor/102.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة العصر
-https://server6.mp3quran.net/shakoor/103.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الهمزة
-https://server6.mp3quran.net/shakoor/104.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفيل
-https://server6.mp3quran.net/shakoor/105.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة قريش
-https://server6.mp3quran.net/shakoor/106.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الماعون
-https://server6.mp3quran.net/shakoor/107.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الكوثر
-https://server6.mp3quran.net/shakoor/108.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الكافرون
-https://server6.mp3quran.net/shakoor/109.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة النصر
-https://server6.mp3quran.net/shakoor/110.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة المسد
-https://server6.mp3quran.net/shakoor/111.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الإخلاص
-https://server6.mp3quran.net/shakoor/112.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الفلق
-https://server6.mp3quran.net/shakoor/113.mp3
-#EXTINF:-1 group-title="Ramazan Shkur Quran",سورة الناس
-https://server6.mp3quran.net/shakoor/114.mp3
-------------------------
-------------------------
+-------------------------
