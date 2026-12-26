@@ -96,10 +96,6 @@ http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
 http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Shna TV" group-title="Kurdish Local",Shna TV
 http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
-#EXTINF:-1 tvg-name="Zhin Film" group-title="Kurdish Local",Zhin Film
-https://stream.halabjavip.online/live/zhintv/main_stream.m3u8
-#EXTINF:-1 tvg-name="Animal Box" group-title="Kurdish Local",Animal Box
-https://stream.halabjavip.online/live/stream/main_stream.m3u8
 #EXTINF:-1 tvg-name="Kalhur tv" group-title="Kurdish Local",Kalhur tv
 https://183.giatvcdn.com/giatv/giatv-kalhurtv_h88/kalhurtv_h88/chunks.m3u8
 #EXTINF:-1 tvg-name="Ranya tv" group-title="Kurdish Local",Ranya TV
@@ -116,10 +112,6 @@ https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
 http://avrstream.com:1935/live/ala-hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Super tv" group-title="Kurdish Local",Super tv
 https://super.krd/live/tv.m3u8
-#EXTINF:-1 tvg-name="Spi family" group-title="Kurdish Local",Spi Family
-https://etawaf.com/tv/hls/spihd/480.m3u8
-#EXTINF:-1 tvg-name="Gewher HD" group-title="Kurdish Local",Gewher HD
-https://cdn.karwan.tv/gewher-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="neroj tv" group-title="Kurdish Local",neroj tv
 https://cdn.karwan.tv/niroj-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Esra HD1" group-title="Kurdish Local",Esra HD1
