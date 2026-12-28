@@ -192,6 +192,10 @@ http://avrstream.com:1935/live/SHARTV/playlist.m3u8
 https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="istar quran" tvg-logo="" group-title="Kurdish Local",Istar quran
 https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAF TV" tvg-logo="" group-title="Kurdish Local",RAF TV
+https://183.giatvcdn.com/ssh101/ssh101/raftv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Halwest TV" tvg-logo="" group-title="Kurdish Local",Halwest TV
+https://halwest-live.ai.studio/api/iptv/live.m3u8
 -------------------------
 Kids World
 -------------------------
