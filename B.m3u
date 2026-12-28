@@ -196,6 +196,8 @@ https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/raftv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Halwest TV" tvg-logo="" group-title="Kurdish Local",Halwest TV
 https://halwest-live.ai.studio/api/iptv/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GK Plus" tvg-logo="" group-title="Kurdish Local",GK Plus
+https://live.host247.net/gk/gkplus/playlist.m3u8
 -------------------------
 Kids World
 -------------------------
