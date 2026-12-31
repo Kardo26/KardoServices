@@ -84,6 +84,11 @@ https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8
 https://voa-ingest.akamaized.net/hls/live/2033781/tvmc02/playlist_1080.m3u8
 #EXTINF:-1 tvg-name="Komala" group-title="Kurdish Sat",Komala
 https://komhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Sercem TV" group-title="Kurdish Sat", Sercem TV
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Like tv" group-title="Kurdish Sat",Like TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+
 --------------------------
 --------------------------
 Kurdish Local
