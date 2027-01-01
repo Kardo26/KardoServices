@@ -223,6 +223,12 @@ https://cdn.karwan.tv/ad-tv/tracks-v1a1/mono.m3u8
 http://dunyahd.ddns.net/live/DunyaHd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Shar Quran" tvg-logo="" group-title="Kurdish Local",Shar Quran
 https://183.giatvcdn.com/giatv/giatv-sharqurantv/sharqurantv/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Super tv1" tvg-logo="" group-title="Kurdish Local",Super Tv
+https://super.krd/live/tv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Super Kidd" tvg-logo="" group-title="Kurdish Local", Super Kids
+https://super.krd/live/kids.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="U TV Hawler" tvg-logo="" group-title="Kurdish Local",U TV hawler
+https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
 -------------------------
 Kids World
 -------------------------
